@@ -1,1 +1,47 @@
-   <!-- Write your code here -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        gap: 30px;
+      }
+
+      #menu-btn {
+        padding: 10px 20px;
+        width: 150px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      #menu {
+        display: none;
+        padding: 16px;
+        background: lightblue;
+        border-radius: 8px;
+        width: 250px;
+        text-align: center;
+      }
+      #menu.show {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="menu-btn">Toggle Menu</button>
+    <div id="menu">
+      <p>Menu Content</p>
+    </div>
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu");
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>
