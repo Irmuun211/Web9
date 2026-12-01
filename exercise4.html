@@ -1,1 +1,39 @@
-  <!-- Write your code here -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Like</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        gap: 20px;
+      }
+      #btn {
+        font-size: 40px;
+        padding: 13px 32px;
+        cursor: pointer;
+      }
+      #count {
+        font-size: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="btn">❤️ Like</button>
+    <p id="count">0</p>
+
+    <script>
+      let b = document.getElementById("btn");
+      let c = document.getElementById("count");
+      let count = 0;
+
+      btn.addEventListener("click", () => {
+        count = count + 1;
+        c.textContent = count;
+      });
+    </script>
+  </body>
+</html>
