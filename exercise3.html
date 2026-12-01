@@ -1,1 +1,36 @@
-   <!-- Write your code here -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hover</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      #text {
+        font-size: 45px;
+        cursor: default;
+      }
+    </style>
+  </head>
+  <body>
+    <p id="text">Hover over me</p>
+
+    <script>
+      let text = document.getElementById("text");
+
+      text.addEventListener("mouseenter", () => {
+        text.style.fontSize = "65px";
+        text.style.color = "blue";
+      });
+
+      text.addEventListener("mouseleave", () => {
+        text.style.fontSize = "45px";
+        text.style.color = "black";
+      });
+    </script>
+  </body>
+</html>
